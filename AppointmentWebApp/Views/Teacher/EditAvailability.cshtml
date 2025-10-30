@@ -1,0 +1,37 @@
+﻿@model AppointmentWebApp.Models.TeacherAvailabilityModel
+@{
+    ViewData["Title"] = "Edit Availability";
+}
+
+<h2>Edit Availability</h2>
+
+<form asp-action="EditAvailability" method="post">
+    <input type="hidden" asp-for="AvailabilityId" />
+
+    <div class="form-group">
+        <label>Day of Week</label>
+        <select asp-for="DayOfWeek" class="form-control">
+            <option value="1">Monday</option>
+            <option value="2">Tuesday</option>
+            <option value="3">Wednesday</option>
+            <option value="4">Thursday</option>
+            <option value="5">Friday</option>
+            <option value="6">Saturday</option>
+            <option value="7">Sunday</option>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="StartTime"></label>
+        <input asp-for="StartTime" type="time" class="form-control" />
+    </div>
+
+    <div class="form-group">
+        <label asp-for="EndTime"></label>
+        <input asp-for="EndTime" type="time" class="form-control" />
+    </div>
+
+    <button type="submit" class="btn btn-success mt-2">Update</button>
+</form>
+
+<a class="btn btn-secondary mt-2" asp-action="AvailabilityList">Cancel</a>

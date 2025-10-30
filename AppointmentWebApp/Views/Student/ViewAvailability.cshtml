@@ -1,0 +1,45 @@
+﻿@model IEnumerable<AppointmentWebApp.Models.TeacherAvailabilityModel>
+
+@{
+    ViewData["Title"] = "Available Slots";
+}
+
+<div class="container mt-4">
+    <h2>Available Slots for @ViewBag.Teacher.FirstName @ViewBag.Teacher.LastName</h2>
+    <hr />
+
+    @if (Model != null && Model.Any())
+    {
+        <table class="table table-bordered table-hover">
+            <thead class="">
+                <tr>
+                    <th>Day</th>
+                    <th>Start</th>
+                    <th>End</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var slot in Model)
+                {
+                    <tr>
+                        <td>@Enum.GetName(typeof(DayOfWeek), slot.DayOfWeek)</td>
+                        <td>@slot.StartTime</td>
+                        <td>@slot.EndTime</td>
+                        <td>
+                            <form asp-action="BookSlot" method="post" class="d-flex">
+                                <input type="hidden" name="availabilityId" value="@slot.AvailabilityId" />
+                                <input type="text" name="purpose" class="form-control form-control-sm me-2" placeholder="Purpose" required />
+                                <button class="btn btn-success btn-sm">Book</button>
+                            </form>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    }
+    else
+    {
+        <p class="text-muted">No available slots found.</p>
+    }
+</div>

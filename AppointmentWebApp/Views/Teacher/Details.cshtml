@@ -1,0 +1,16 @@
+﻿@model AppointmentWebApp.Models.AppointmentModel
+@{
+    ViewData["Title"] = "Appointment Details";
+}
+
+<h2>Appointment Details</h2>
+
+<table class="table table-bordered">
+    <tr><th>Date</th><td>@Model.AppointmentDate</td></tr>
+    <tr><th>Time</th><td>@Model.AppointmentTime - @Model.AppointmentEndTime</td></tr>
+    <tr><th>Student</th><td>@Model.Student?.FirstName @Model.Student?.LastName</td></tr>
+    <tr><th>Purpose</th><td>@Model.Purpose</td></tr>
+    <tr><th>Status</th><td>@Model.Status</td></tr>
+</table>
+
+<a class="btn btn-secondary" asp-action="Dashboard">Back</a>

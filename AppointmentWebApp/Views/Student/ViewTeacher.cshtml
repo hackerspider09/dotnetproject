@@ -1,0 +1,51 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+
+    string GetDayName(int dayOfWeek)
+{
+    return dayOfWeek switch
+    {
+        1 => "Monday",
+        2 => "Tuesday",
+        3 => "Wednesday",
+        4 => "Thursday",
+        5 => "Friday",
+        6 => "Saturday",
+        7 => "Sunday",
+        _ => "Unknown"
+    };
+}
+}
+
+<div>
+    <h1>Teacher detail</h1>
+
+    <div>
+        <h2>@ViewBag.teacherDetail.FirstName @ViewBag.teacherDetail.LastName</h2>
+    </div>
+
+    <div>
+        <table class="table">
+            <tr>
+                <th>Day of Week</th>
+                <th>Available Time</th>
+            </tr>
+            @foreach (var data in ViewBag.teacherAvailDetail)
+            {
+                <tr>
+                    <td>@GetDayName(data.Key.DayOfWeek)</td>
+                    <td>
+                        <ol>
+                            @foreach(var timeData in data)
+                            {
+                                <li>@timeData.StartTime - @timeData.EndTime</li>
+                            }
+                        </ol>
+                    </td>
+                </tr>
+            }
+        </table>
+    </div>
+</div>

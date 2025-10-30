@@ -1,0 +1,29 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+
+
+<div>
+    <table class="table">
+        <tr>
+            <th>ID</th>
+            <th>First Name</th>
+            <th>Last Name</th>
+
+            <th>View Calender</th>
+
+        </tr>
+        @foreach (var teacher in ViewBag.teacherdata)
+        {
+            <tr>
+                <td> @teacher.TeacherId </td>
+                <td>@teacher.FirstName  </td>
+                <td>@teacher.LastName  </td>
+                <td><a asp-action="ViewTeacher" asp-route-id="@teacher.TeacherId">View</a></td>
+            </tr>
+        }
+    </table>
+
+</div>

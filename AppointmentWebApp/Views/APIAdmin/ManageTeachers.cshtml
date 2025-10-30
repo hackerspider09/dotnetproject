@@ -1,0 +1,28 @@
+﻿@model IEnumerable<AppointmentWebApp.Models.TeacherModel>
+
+<h2>Manage Teachers</h2>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Teacher ID</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Subject</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var t in Model)
+        {
+            <tr>
+                <td>@t.TeacherId</td>
+                <td>@t.FirstName @t.LastName</td>
+                <td>@t.User?.Email</td>
+                <td>
+                    <a asp-action="DeleteTeacher" asp-route-id="@t.TeacherId" class="btn btn-danger btn-sm">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

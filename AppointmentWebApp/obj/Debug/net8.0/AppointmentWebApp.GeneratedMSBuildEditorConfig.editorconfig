@@ -1,0 +1,145 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = AppointmentWebApp
+build_property.RootNamespace = AppointmentWebApp
+build_property.ProjectDir = C:\Users\KhatakePrasad\OneDrive - Stratacent Inc\Documents\Training\DotNet\Day1\AppointmentWebApp\AppointmentWebApp\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\KhatakePrasad\OneDrive - Stratacent Inc\Documents\Training\DotNet\Day1\AppointmentWebApp\AppointmentWebApp
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/KhatakePrasad/OneDrive - Stratacent Inc/Documents/Training/DotNet/Day1/AppointmentWebApp/AppointmentWebApp/Views/Account/AccessDenied.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxBY2Nlc3NEZW5pZWQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/KhatakePrasad/OneDrive - Stratacent Inc/Documents/Training/DotNet/Day1/AppointmentWebApp/AppointmentWebApp/Views/Account/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxMb2dpbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/KhatakePrasad/OneDrive - Stratacent Inc/Documents/Training/DotNet/Day1/AppointmentWebApp/AppointmentWebApp/Views/Account/Register.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxSZWdpc3Rlci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/KhatakePrasad/OneDrive - Stratacent Inc/Documents/Training/DotNet/Day1/AppointmentWebApp/AppointmentWebApp/Views/Admin/Dashboard.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cRGFzaGJvYXJkLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/KhatakePrasad/OneDrive - Stratacent Inc/Documents/Training/DotNet/Day1/AppointmentWebApp/AppointmentWebApp/Views/Admin/ManageAppointments.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cTWFuYWdlQXBwb2ludG1lbnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/KhatakePrasad/OneDrive - Stratacent Inc/Documents/Training/DotNet/Day1/AppointmentWebApp/AppointmentWebApp/Views/Admin/ManageStudents.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cTWFuYWdlU3R1ZGVudHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/KhatakePrasad/OneDrive - Stratacent Inc/Documents/Training/DotNet/Day1/AppointmentWebApp/AppointmentWebApp/Views/Admin/ManageTeachers.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cTWFuYWdlVGVhY2hlcnMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/KhatakePrasad/OneDrive - Stratacent Inc/Documents/Training/DotNet/Day1/AppointmentWebApp/AppointmentWebApp/Views/APIAdmin/Dashboard.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQVBJQWRtaW5cRGFzaGJvYXJkLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/KhatakePrasad/OneDrive - Stratacent Inc/Documents/Training/DotNet/Day1/AppointmentWebApp/AppointmentWebApp/Views/APIAdmin/ManageAppointments.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQVBJQWRtaW5cTWFuYWdlQXBwb2ludG1lbnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/KhatakePrasad/OneDrive - Stratacent Inc/Documents/Training/DotNet/Day1/AppointmentWebApp/AppointmentWebApp/Views/APIAdmin/ManageStudents.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQVBJQWRtaW5cTWFuYWdlU3R1ZGVudHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/KhatakePrasad/OneDrive - Stratacent Inc/Documents/Training/DotNet/Day1/AppointmentWebApp/AppointmentWebApp/Views/APIAdmin/ManageTeachers.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQVBJQWRtaW5cTWFuYWdlVGVhY2hlcnMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/KhatakePrasad/OneDrive - Stratacent Inc/Documents/Training/DotNet/Day1/AppointmentWebApp/AppointmentWebApp/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/KhatakePrasad/OneDrive - Stratacent Inc/Documents/Training/DotNet/Day1/AppointmentWebApp/AppointmentWebApp/Views/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/KhatakePrasad/OneDrive - Stratacent Inc/Documents/Training/DotNet/Day1/AppointmentWebApp/AppointmentWebApp/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/KhatakePrasad/OneDrive - Stratacent Inc/Documents/Training/DotNet/Day1/AppointmentWebApp/AppointmentWebApp/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/KhatakePrasad/OneDrive - Stratacent Inc/Documents/Training/DotNet/Day1/AppointmentWebApp/AppointmentWebApp/Views/Student/BookAppointment.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU3R1ZGVudFxCb29rQXBwb2ludG1lbnQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/KhatakePrasad/OneDrive - Stratacent Inc/Documents/Training/DotNet/Day1/AppointmentWebApp/AppointmentWebApp/Views/Student/BrowseTeachers.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU3R1ZGVudFxCcm93c2VUZWFjaGVycy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/KhatakePrasad/OneDrive - Stratacent Inc/Documents/Training/DotNet/Day1/AppointmentWebApp/AppointmentWebApp/Views/Student/Dashboard.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU3R1ZGVudFxEYXNoYm9hcmQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/KhatakePrasad/OneDrive - Stratacent Inc/Documents/Training/DotNet/Day1/AppointmentWebApp/AppointmentWebApp/Views/Student/ViewAvailability.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU3R1ZGVudFxWaWV3QXZhaWxhYmlsaXR5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/KhatakePrasad/OneDrive - Stratacent Inc/Documents/Training/DotNet/Day1/AppointmentWebApp/AppointmentWebApp/Views/Student/ViewTeacher.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU3R1ZGVudFxWaWV3VGVhY2hlci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/KhatakePrasad/OneDrive - Stratacent Inc/Documents/Training/DotNet/Day1/AppointmentWebApp/AppointmentWebApp/Views/Teacher/AvailabilityList.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVGVhY2hlclxBdmFpbGFiaWxpdHlMaXN0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/KhatakePrasad/OneDrive - Stratacent Inc/Documents/Training/DotNet/Day1/AppointmentWebApp/AppointmentWebApp/Views/Teacher/CreateAvailability.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVGVhY2hlclxDcmVhdGVBdmFpbGFiaWxpdHkuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/KhatakePrasad/OneDrive - Stratacent Inc/Documents/Training/DotNet/Day1/AppointmentWebApp/AppointmentWebApp/Views/Teacher/Dashboard.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVGVhY2hlclxEYXNoYm9hcmQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/KhatakePrasad/OneDrive - Stratacent Inc/Documents/Training/DotNet/Day1/AppointmentWebApp/AppointmentWebApp/Views/Teacher/DeleteAvailability.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVGVhY2hlclxEZWxldGVBdmFpbGFiaWxpdHkuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/KhatakePrasad/OneDrive - Stratacent Inc/Documents/Training/DotNet/Day1/AppointmentWebApp/AppointmentWebApp/Views/Teacher/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVGVhY2hlclxEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/KhatakePrasad/OneDrive - Stratacent Inc/Documents/Training/DotNet/Day1/AppointmentWebApp/AppointmentWebApp/Views/Teacher/EditAvailability.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVGVhY2hlclxFZGl0QXZhaWxhYmlsaXR5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/KhatakePrasad/OneDrive - Stratacent Inc/Documents/Training/DotNet/Day1/AppointmentWebApp/AppointmentWebApp/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/KhatakePrasad/OneDrive - Stratacent Inc/Documents/Training/DotNet/Day1/AppointmentWebApp/AppointmentWebApp/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/KhatakePrasad/OneDrive - Stratacent Inc/Documents/Training/DotNet/Day1/AppointmentWebApp/AppointmentWebApp/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-hybfomiiiy

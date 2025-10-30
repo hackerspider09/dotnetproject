@@ -1,0 +1,35 @@
+﻿@model IEnumerable<AppointmentWebApp.Models.TeacherAvailabilityModel>
+@{
+    ViewData["Title"] = "My Availability";
+}
+
+<h2>My Availability</h2>
+
+<a class="btn btn-primary mb-3" asp-action="CreateAvailability">Add New Slot</a>
+
+<table class="table table-bordered table-striped">
+    <thead>
+        <tr>
+            <th>Day</th>
+            <th>Start</th>
+            <th>End</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var slot in Model)
+        {
+            <tr>
+                <td>@Enum.GetName(typeof(DayOfWeek), slot.DayOfWeek - 1)</td>
+                <td>@slot.StartTime</td>
+                <td>@slot.EndTime</td>
+                <td>
+                    <a class="btn btn-sm btn-warning" asp-action="EditAvailability" asp-route-id="@slot.AvailabilityId">Edit</a>
+                    <a class="btn btn-sm btn-danger" asp-action="DeleteAvailability" asp-route-id="@slot.AvailabilityId">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<a class="btn btn-secondary" asp-action="Dashboard">Back to Dashboard</a>

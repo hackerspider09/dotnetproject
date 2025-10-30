@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "AppointmentWebAPI\\AppointmentWebAPI.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "AppointmentWebApp\\AppointmentWebApp.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

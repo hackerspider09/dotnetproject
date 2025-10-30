@@ -1,0 +1,186 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\KhatakePrasad\\OneDrive - Stratacent Inc\\Documents\\Training\\DotNet\\Day1\\AppointmentWebApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CB17C7B3-2EFC-4EB4-923E-40EEA948E669}|AppointmentWebApp\\AppointmentWebApp.csproj|c:\\users\\khatakeprasad\\onedrive - stratacent inc\\documents\\training\\dotnet\\day1\\appointmentwebapp\\appointmentwebapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CB17C7B3-2EFC-4EB4-923E-40EEA948E669}|AppointmentWebApp\\AppointmentWebApp.csproj|solutionrelative:appointmentwebapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB17C7B3-2EFC-4EB4-923E-40EEA948E669}|AppointmentWebApp\\AppointmentWebApp.csproj|c:\\users\\khatakeprasad\\onedrive - stratacent inc\\documents\\training\\dotnet\\day1\\appointmentwebapp\\appointmentwebapp\\views\\admin\\manageteachers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CB17C7B3-2EFC-4EB4-923E-40EEA948E669}|AppointmentWebApp\\AppointmentWebApp.csproj|solutionrelative:appointmentwebapp\\views\\admin\\manageteachers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB17C7B3-2EFC-4EB4-923E-40EEA948E669}|AppointmentWebApp\\AppointmentWebApp.csproj|c:\\users\\khatakeprasad\\onedrive - stratacent inc\\documents\\training\\dotnet\\day1\\appointmentwebapp\\appointmentwebapp\\views\\admin\\managestudents.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CB17C7B3-2EFC-4EB4-923E-40EEA948E669}|AppointmentWebApp\\AppointmentWebApp.csproj|solutionrelative:appointmentwebapp\\views\\admin\\managestudents.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB17C7B3-2EFC-4EB4-923E-40EEA948E669}|AppointmentWebApp\\AppointmentWebApp.csproj|c:\\users\\khatakeprasad\\onedrive - stratacent inc\\documents\\training\\dotnet\\day1\\appointmentwebapp\\appointmentwebapp\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB17C7B3-2EFC-4EB4-923E-40EEA948E669}|AppointmentWebApp\\AppointmentWebApp.csproj|solutionrelative:appointmentwebapp\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB17C7B3-2EFC-4EB4-923E-40EEA948E669}|AppointmentWebApp\\AppointmentWebApp.csproj|c:\\users\\khatakeprasad\\onedrive - stratacent inc\\documents\\training\\dotnet\\day1\\appointmentwebapp\\appointmentwebapp\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB17C7B3-2EFC-4EB4-923E-40EEA948E669}|AppointmentWebApp\\AppointmentWebApp.csproj|solutionrelative:appointmentwebapp\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB17C7B3-2EFC-4EB4-923E-40EEA948E669}|AppointmentWebApp\\AppointmentWebApp.csproj|c:\\users\\khatakeprasad\\onedrive - stratacent inc\\documents\\training\\dotnet\\day1\\appointmentwebapp\\appointmentwebapp\\models\\studentsmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB17C7B3-2EFC-4EB4-923E-40EEA948E669}|AppointmentWebApp\\AppointmentWebApp.csproj|solutionrelative:appointmentwebapp\\models\\studentsmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB17C7B3-2EFC-4EB4-923E-40EEA948E669}|AppointmentWebApp\\AppointmentWebApp.csproj|c:\\users\\khatakeprasad\\onedrive - stratacent inc\\documents\\training\\dotnet\\day1\\appointmentwebapp\\appointmentwebapp\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB17C7B3-2EFC-4EB4-923E-40EEA948E669}|AppointmentWebApp\\AppointmentWebApp.csproj|solutionrelative:appointmentwebapp\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB17C7B3-2EFC-4EB4-923E-40EEA948E669}|AppointmentWebApp\\AppointmentWebApp.csproj|c:\\users\\khatakeprasad\\onedrive - stratacent inc\\documents\\training\\dotnet\\day1\\appointmentwebapp\\appointmentwebapp\\controllers\\teachercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB17C7B3-2EFC-4EB4-923E-40EEA948E669}|AppointmentWebApp\\AppointmentWebApp.csproj|solutionrelative:appointmentwebapp\\controllers\\teachercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\KhatakePrasad\\OneDrive - Stratacent Inc\\Documents\\Training\\DotNet\\Day1\\AppointmentWebApp\\.vs\\SQLQuery1.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:.vs\\SQLQuery1.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB17C7B3-2EFC-4EB4-923E-40EEA948E669}|AppointmentWebApp\\AppointmentWebApp.csproj|c:\\users\\khatakeprasad\\onedrive - stratacent inc\\documents\\training\\dotnet\\day1\\appointmentwebapp\\appointmentwebapp\\models\\teachersmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB17C7B3-2EFC-4EB4-923E-40EEA948E669}|AppointmentWebApp\\AppointmentWebApp.csproj|solutionrelative:appointmentwebapp\\models\\teachersmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TeacherController.cs",
+              "DocumentMoniker": "C:\\Users\\KhatakePrasad\\OneDrive - Stratacent Inc\\Documents\\Training\\DotNet\\Day1\\AppointmentWebApp\\AppointmentWebApp\\Controllers\\TeacherController.cs",
+              "RelativeDocumentMoniker": "AppointmentWebApp\\Controllers\\TeacherController.cs",
+              "ToolTip": "C:\\Users\\KhatakePrasad\\OneDrive - Stratacent Inc\\Documents\\Training\\DotNet\\Day1\\AppointmentWebApp\\AppointmentWebApp\\Controllers\\TeacherController.cs",
+              "RelativeToolTip": "AppointmentWebApp\\Controllers\\TeacherController.cs",
+              "ViewState": "AgIAAIgAAAAAAAAAAAAswAkAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T19:04:32.344Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TeachersModel.cs",
+              "DocumentMoniker": "C:\\Users\\KhatakePrasad\\OneDrive - Stratacent Inc\\Documents\\Training\\DotNet\\Day1\\AppointmentWebApp\\AppointmentWebApp\\Models\\TeachersModel.cs",
+              "RelativeDocumentMoniker": "AppointmentWebApp\\Models\\TeachersModel.cs",
+              "ToolTip": "C:\\Users\\KhatakePrasad\\OneDrive - Stratacent Inc\\Documents\\Training\\DotNet\\Day1\\AppointmentWebApp\\AppointmentWebApp\\Models\\TeachersModel.cs",
+              "RelativeToolTip": "AppointmentWebApp\\Models\\TeachersModel.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T18:42:36.237Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\KhatakePrasad\\OneDrive - Stratacent Inc\\Documents\\Training\\DotNet\\Day1\\AppointmentWebApp\\AppointmentWebApp\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "AppointmentWebApp\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\KhatakePrasad\\OneDrive - Stratacent Inc\\Documents\\Training\\DotNet\\Day1\\AppointmentWebApp\\AppointmentWebApp\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "AppointmentWebApp\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAwwB0AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T19:04:54.548Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StudentsModel.cs",
+              "DocumentMoniker": "C:\\Users\\KhatakePrasad\\OneDrive - Stratacent Inc\\Documents\\Training\\DotNet\\Day1\\AppointmentWebApp\\AppointmentWebApp\\Models\\StudentsModel.cs",
+              "RelativeDocumentMoniker": "AppointmentWebApp\\Models\\StudentsModel.cs",
+              "ToolTip": "C:\\Users\\KhatakePrasad\\OneDrive - Stratacent Inc\\Documents\\Training\\DotNet\\Day1\\AppointmentWebApp\\AppointmentWebApp\\Models\\StudentsModel.cs",
+              "RelativeToolTip": "AppointmentWebApp\\Models\\StudentsModel.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAiwA0AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T18:42:55.933Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\KhatakePrasad\\OneDrive - Stratacent Inc\\Documents\\Training\\DotNet\\Day1\\AppointmentWebApp\\AppointmentWebApp\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "AppointmentWebApp\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\KhatakePrasad\\OneDrive - Stratacent Inc\\Documents\\Training\\DotNet\\Day1\\AppointmentWebApp\\AppointmentWebApp\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "AppointmentWebApp\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAmwBYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T19:05:15.804Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\KhatakePrasad\\OneDrive - Stratacent Inc\\Documents\\Training\\DotNet\\Day1\\AppointmentWebApp\\AppointmentWebApp\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "AppointmentWebApp\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\KhatakePrasad\\OneDrive - Stratacent Inc\\Documents\\Training\\DotNet\\Day1\\AppointmentWebApp\\AppointmentWebApp\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "AppointmentWebApp\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAIwD0AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-30T18:50:24.546Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\KhatakePrasad\\OneDrive - Stratacent Inc\\Documents\\Training\\DotNet\\Day1\\AppointmentWebApp\\AppointmentWebApp\\appsettings.json",
+              "RelativeDocumentMoniker": "AppointmentWebApp\\appsettings.json",
+              "ToolTip": "C:\\Users\\KhatakePrasad\\OneDrive - Stratacent Inc\\Documents\\Training\\DotNet\\Day1\\AppointmentWebApp\\AppointmentWebApp\\appsettings.json",
+              "RelativeToolTip": "AppointmentWebApp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-30T18:56:49.46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ManageTeachers.cshtml",
+              "DocumentMoniker": "C:\\Users\\KhatakePrasad\\OneDrive - Stratacent Inc\\Documents\\Training\\DotNet\\Day1\\AppointmentWebApp\\AppointmentWebApp\\Views\\Admin\\ManageTeachers.cshtml",
+              "RelativeDocumentMoniker": "AppointmentWebApp\\Views\\Admin\\ManageTeachers.cshtml",
+              "ToolTip": "C:\\Users\\KhatakePrasad\\OneDrive - Stratacent Inc\\Documents\\Training\\DotNet\\Day1\\AppointmentWebApp\\AppointmentWebApp\\Views\\Admin\\ManageTeachers.cshtml",
+              "RelativeToolTip": "AppointmentWebApp\\Views\\Admin\\ManageTeachers.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-30T18:53:52.479Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ManageStudents.cshtml",
+              "DocumentMoniker": "C:\\Users\\KhatakePrasad\\OneDrive - Stratacent Inc\\Documents\\Training\\DotNet\\Day1\\AppointmentWebApp\\AppointmentWebApp\\Views\\Admin\\ManageStudents.cshtml",
+              "RelativeDocumentMoniker": "AppointmentWebApp\\Views\\Admin\\ManageStudents.cshtml",
+              "ToolTip": "C:\\Users\\KhatakePrasad\\OneDrive - Stratacent Inc\\Documents\\Training\\DotNet\\Day1\\AppointmentWebApp\\AppointmentWebApp\\Views\\Admin\\ManageStudents.cshtml",
+              "RelativeToolTip": "AppointmentWebApp\\Views\\Admin\\ManageStudents.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABQAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-30T18:48:55.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SQLQuery1.sql",
+              "DocumentMoniker": "C:\\Users\\KhatakePrasad\\OneDrive - Stratacent Inc\\Documents\\Training\\DotNet\\Day1\\AppointmentWebApp\\.vs\\SQLQuery1.sql",
+              "RelativeDocumentMoniker": ".vs\\SQLQuery1.sql",
+              "ToolTip": "C:\\Users\\KhatakePrasad\\OneDrive - Stratacent Inc\\Documents\\Training\\DotNet\\Day1\\AppointmentWebApp\\.vs\\SQLQuery1.sql",
+              "RelativeToolTip": ".vs\\SQLQuery1.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-10-30T14:14:32.284Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
